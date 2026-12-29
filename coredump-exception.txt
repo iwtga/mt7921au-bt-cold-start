@@ -1,0 +1,16 @@
+Bluetooth devcoredump captured from /sys/class/devcoredump on cold start
+Controller 0x7961 (MT7921AU / MT7961), Driver: btusb, Vendor: MediaTek
+Firmware Version: 0x8A01, Build Time 20240219111427
+
+;;[CONNSYS] coredump start ..
+;<EXCEPTION> , BGF0, id=0x1 BT , isr=0x0, irq=0x8, lr=0x921664, ipc=0x921672,
+             eva=0x921672, swid=0x7310, p1=0xB0, p2=0x0, itype=0x731000E2, exp_t=132316
+; exception type: ABT        <-- data abort inside BT firmware
+;exp_main: jump from exception
+;PC log(0..N) = 0x80953A 0x80958E 0x809E22 0x809EC8 0x809ECC 0x809F02 0x809F06
+               0x809F12 0x816BF8 0x816C52 0x816D00 0x816D04 0x902DCE 0x902E96
+               0x902E9A 0x903448 0x903458 0x904790 0x9047BC 0x9047C0
+;coredump end
+
+Same ABT exception (same ipc / PC-log region 0x8xxxxx + 0x9xxxxx) is produced with
+firmware build 20261207091133 as well.

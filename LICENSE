@@ -1,0 +1,6 @@
+Documentation, logs and the decoded coredump in this repository are released under
+CC0 1.0 (public domain dedication): https://creativecommons.org/publicdomain/zero/1.0/
+
+Exception: experiment/subsys-reset-before-download.patch is a derivative of the Linux
+kernel's drivers/bluetooth/btmtk.c and is therefore licensed GPL-2.0-only, like that file.
+It is published only as a tested NEGATIVE result and is not intended for upstream merge.

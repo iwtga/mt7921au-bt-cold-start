@@ -1,0 +1,16 @@
+00:57:32kernel: Bluetooth: hci1: urb 0000000092fac922 failed to resubmit (2)
+00:57:34kernel: usb 7-1: authorized to connect
+00:57:34kernel: Bluetooth: hci1: HW/SW Version: 0x008a008a, Build Time: 20261207091133
+00:57:37kernel: Bluetooth: hci1: command 0xfd98 tx timeout
+00:57:37kernel: Bluetooth: hci1: Failed to apply iso setting (-110)
+00:57:37kernel: Bluetooth: hci1: Device setup in 2152960 usecs
+00:57:37kernel: Bluetooth: hci1: HCI Enhanced Setup Synchronous Connection command is advertised, but not supported.
+00:57:39kernel: Bluetooth: hci1: Opcode 0x0c03 failed: -110
+00:57:41kernel: Bluetooth: hci1: Failed to read MSFT supported features (-110)
+00:57:43kernel: Bluetooth: hci1: AOSP get vendor capabilities (-110)
+00:57:43kernel: usb 7-1: reset SuperSpeed USB device number 8 using xhci_hcd
+00:57:43kernel: Bluetooth: hci1: HW/SW Version: 0x008a008a, Build Time: 20261207091133
+00:57:45kernel: Bluetooth: hci1: Device setup in 2394669 usecs
+00:57:45kernel: Bluetooth: hci1: HCI Enhanced Setup Synchronous Connection command is advertised, but not supported.
+00:57:46kernel: Bluetooth: hci1: AOSP extensions version v1.00
+00:57:46kernel: Bluetooth: hci1: AOSP quality report is supported

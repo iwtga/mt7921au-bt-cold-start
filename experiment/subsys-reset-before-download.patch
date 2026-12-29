@@ -1,0 +1,21 @@
+# TESTED, NEGATIVE RESULT - NOT for upstream. Derived from Linux drivers/bluetooth/btmtk.c (GPL-2.0).
+# Adds a subsys reset before the first fw download on 0x7961; does NOT fix the cold-start crash
+# (see ../README.md). Published only to document that this approach fails (re-confirms ccfc8948).
+--- a/drivers/bluetooth/btmtk.c
++++ b/drivers/bluetooth/btmtk.c
+@@ -1329,6 +1329,15 @@
+ 		btmtk_fw_get_filename(fw_bin_name, sizeof(fw_bin_name), dev_id,
+ 				      fw_version, fw_flavor);
+ 
++		/* EXPERIMENT (not for upstream): clean the BT subsystem state
++		 * before the first cold-plug firmware download on 7961, to test
++		 * whether it avoids the cold-start firmware ABT crash.
++		 */
++		if (dev_id == 0x7961) {
++			bt_dev_info(hdev, "EXPT: subsys_reset before fw download");
++			btmtk_usb_subsys_reset(hdev, dev_id);
++		}
++
+ 		err = btmtk_setup_firmware_79xx(hdev, fw_bin_name,
+ 						btmtk_usb_hci_wmt_sync);
+ 		if (err < 0) {
